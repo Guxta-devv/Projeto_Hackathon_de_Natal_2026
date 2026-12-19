@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natal e Fim de Ano Seguro</title>
+  <script src="app.js" defer></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="topbar">
+    <a class="brand" href="#">NATAL SEGURO</a>
+    <nav class="nav-links">
+      <button class="nav-btn active" onclick="showView('simulacoes', this)">Simulações</button>
+      <button class="nav-btn" onclick="showView('quiz', this)">Mini-Quiz</button>
+      <button class="nav-btn" onclick="showView('ajuda', this)">Ajuda e Links</button>
+    </nav>
+    <button class="sos-btn" onclick="showView('ajuda', document.querySelectorAll('.nav-btn')[2])">✓ Já caí em um golpe / Ajuda</button>
+  </header>
+
+  <div class="status-strip">
+    <div class="progress-wrap">
+      <div class="progress-meta">
+        <span>Cuidados concluídos neste navegador</span>
+        <strong id="progress-label">0 / 6</strong>
+      </div>
+      <div class="progress-track">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+    </div>
+    <button class="reset-mini" onclick="resetProgress()">Resetar</button>
+  </div>
+
+  <main class="main">
+    <section id="simulacoes" class="section-view active">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="eyebrow">Escolha um cenário</div>
+          <h1>O que você faria?</h1>
+          <p>Clique em um cenário de fim de ano para ver o risco comum, o que fazer na hora e marcar o cuidado no seu checklist.</p>
+          <div class="hint">▷ Selecione um cartão ao lado para abrir as informações</div>
+        </div>
+
+        <div class="scenarios-grid" id="scenarios-grid"></div>
+      </div>
+
+      <div class="detail-box" id="detail-box">
+        <div class="detail-top">
+          <h3 id="detail-title"></h3>
+          <button class="check-toggle" id="detail-check-btn"></button>
+        </div>
+        <div class="detail-cols">
+          <div class="detail-panel">
+            <span class="detail-label">O que costuma acontecer</span>
+            <p id="detail-risk"></p>
+          </div>
+          <div class="detail-panel">
+            <span class="detail-label">O que fazer na hora</span>
+            <p id="detail-action"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="section-view">
+      <div class="eyebrow">Simulador rápido</div>
+      <h2 style="margin-bottom: 14px;">Golpe ou confiável? (Exemplos fictícios)</h2>
+      <div class="grid-cards">
+        <div class="info-card">
+          <h3>SMS de taxa de entrega</h3>
+          <p>"Encomenda retida nas festas. Pague taxa de R$ 24,90 em link encurtado enviado por SMS."</p>
+          <button class="quiz-btn" onclick="checkQuiz(this, false, 'Sinal de alerta: mensagens de cobrança por SMS com link encurtado exigindo urgência costumam ser golpe. Confira só no app oficial.')">Parece confiável</button>
+          <button class="quiz-btn" onclick="checkQuiz(this, true, 'Correto! Nunca clique em links de pagamento enviados por SMS; abra o site ou app oficial diretamente.')">É golpe</button>
+          <div class="quiz-result"></div>
+        </div>
+
+        <div class="info-card">
+          <h3>Cartão virtual em loja conhecida</h3>
+          <p>"Você digitou o endereço oficial da loja, conferiu a conexão segura e usou um cartão virtual com limite controlado."</p>
+          <button class="quiz-btn" onclick="checkQuiz(this, true, 'Correto! Acessar o endereço diretamente e usar cartão virtual ajuda a reduzir riscos em compras online.')">Parece confiável</button>
+          <button class="quiz-btn" onclick="checkQuiz(this, false, 'Na verdade, essa é uma boa prática de prevenção quando o site oficial é verificado diretamente.')">É golpe</button>
+          <div class="quiz-result"></div>
+        </div>
+
+        <div class="info-card">
+          <h3>Falso amigo pedindo Pix</h3>
+          <p>"Número novo no WhatsApp pede Pix urgente dizendo que o app do banco bloqueou durante uma viagem."</p>
+          <button class="quiz-btn" onclick="checkQuiz(this, false, 'Atenção: pedidos urgentes de dinheiro por número novo merecem confirmação por ligação de voz em um número conhecido.')">Parece confiável</button>
+          <button class="quiz-btn" onclick="checkQuiz(this, true, 'Correto! Sempre confirme por telefone ou outro canal conhecido antes de transferir dinheiro.')">É golpe</button>
+          <div class="quiz-result"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ajuda" class="section-view">
+      <div class="eyebrow">Ação rápida</div>
+      <h2 style="margin-bottom: 14px;">Canais oficiais e primeiros passos</h2>
+      <div class="grid-cards">
+        <div class="info-card">
+          <h3>📱 Celular Seguro</h3>
+          <p>Bloqueie aparelho, linha e contas vinculadas em caso de roubo ou furto.</p>
+          <a class="action-link" href="https://celularseguro.mj.gov.br/" target="_blank" rel="noopener noreferrer">Abrir Celular Seguro ↗</a>
+        </div>
+        <div class="info-card">
+          <h3>📝 Delegacia Online (RJ)</h3>
+          <p>Registre ocorrência pela internet nos casos previstos pela Polícia Civil.</p>
+          <a class="action-link" href="https://dedic.pcivil.rj.gov.br/" target="_blank" rel="noopener noreferrer">Abrir Delegacia Online ↗</a>
+        </div>
+        <div class="info-card">
+          <h3>💸 Golpe do Pix (MED)</h3>
+          <p>Veja orientações oficiais do Banco Central sobre o Mecanismo Especial de Devolução.</p>
+          <a class="action-link" href="https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med" target="_blank" rel="noopener noreferrer">Ver no Banco Central ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="phones">
+      <a class="phone-chip" href="tel:190">190 • Polícia Militar</a>
+      <a class="phone-chip" href="tel:192">192 • SAMU</a>
+      <a class="phone-chip" href="tel:193">193 • Bombeiros</a>
+      <a class="phone-chip" href="tel:180">180 • Mulher</a>
+      <a class="phone-chip" href="tel:100">100 • Direitos Humanos</a>
+    </div>
+    <p class="disclaimer">
+      Projeto educativo e preventivo • Não coleta ou envia dados pessoais a servidores (o progresso fica salvo apenas no navegador). Cenários fictícios.
+    </p>
+  </footer>
+</div>
+
+
+
+</body>
+</html>
