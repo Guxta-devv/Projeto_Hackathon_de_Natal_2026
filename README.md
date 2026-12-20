@@ -83,7 +83,9 @@ Guia interativo e educativo em página única para ajudar pessoas a identificare
 
 ```text
 /
-├── index.html   # Aplicação completa (HTML, CSS e JavaScript embutidos)
+├── index.html   # criação dos elementos visuais HTML
+├──app.js      # construção da interção da pagina estatica
+├──style.css   # estilização da pagina
 └── README.md    # Documentação do projeto
 ```
 
