@@ -73,7 +73,7 @@ Guia interativo e educativo em página única para ajudar pessoas a identificare
 
 ## 🛠️ Tecnologias utilizadas
 
-* **HTML5** (estrutura em arquivo único `index.html`)
+* **HTML5** (estrutura visual `index.html`)
 * **CSS3** (layout responsivo com Grid/Flexbox, tema escuro e efeito translúcido/`backdrop-filter`)
 * **JavaScript (ES6 puro)** (navegação entre seções, renderização dinâmica dos cartões, mini-quiz e `localStorage`)
 
