@@ -1,112 +1,49 @@
-# 🎄 Natal e Fim de Ano Seguro
+# Natal e Fim de Ano Seguro
 
-Guia interativo e educativo em página única para ajudar pessoas a identificarem riscos comuns e adotarem medidas rápidas de prevenção durante as festas de fim de ano.
+**Hackathon de Natal — Papo de Dev RJ · 2026**  
+**Tema:** Segurança Pública  
+**Participante:** [Luiz Gustavo Figueira Feijó Ganhadeiro]  
+**Área de atuação:** [Full stack]  
+**Formato da entrega:** Aplicação web (site responsivo )  
+**Pitch:** [Vídeo de demonstração (Google Drive)](https://drive.google.com/file/d/1bli70lBTMhV8NC-5tckEpj4Oe4Hi6ycL/view?usp=sharing)  
+**Perfil para divulgação em caso de premiação:** [Link do perfil]
 
-> **Evento:** Hackathon de Natal — Papo de Dev RJ\
-> **Tema:** Segurança Pública\
-> **Status:** Protótipo funcional em arquivo único (`index.html`)
+## Sobre o projeto
 
----
+No período de Natal e Ano Novo, o aumento das compras online, viagens e eventos lotados eleva a exposição a golpes digitais e situações de vulnerabilidade em casa ou na rua. O público-alvo são pessoas que precisam de orientação rápida e confiável no dia a dia, sem perder tempo lendo textos longos ou criando contas.
 
-## 🎯 Problema e Solução
+A solução entregue é uma aplicação web leve, responsiva e educativa em página única (**Natal e Fim de Ano Seguro**). Ela reúne cenários práticos clicáveis (*"O que você faria?"*), checklist com progresso salvo apenas no navegador (`localStorage`), um Mini-Quiz com exemplos fictícios e atalhos diretos para canais e telefones oficiais de emergência — tudo sem coletar dados pessoais.
 
-* **Problema:** No período de fim de ano, aumentam as compras online, viagens e eventos, e muitas pessoas ficam em dúvida sobre cuidados básicos de prevenção ou não têm os canais oficiais de emergência reunidos em um único lugar.
-* **Solução:** Uma aplicação web leve, responsiva e com interface escura de alto contraste que reúne:
-  * Cenários interativos de fim de ano com explicação do risco e ação recomendada;
-  * Checklist de prevenção com barra de progresso salva localmente no navegador;
-  * Mini-quiz educativo com exemplos fictícios;
-  * Atalhos diretos para serviços e telefones oficiais de emergência.
+## Acesso à entrega
 
----
+- **Site publicado (HostGator):** [Link da aplicação na HostGator]
+- **Código-fonte:** https://github.com/Guxta-devv/Projeto_Hackathon_de_Natal_2026
 
-## ✅ Funcionalidades entregues nesta versão
+## Versão entregue
 
-### 1. Simulações interativas ("O que você faria?")
+**Identificação da versão:** [Link do commit no GitHub ou tag da versão, ex.: v1.0.0]
 
-* Grade com **6 cartões clicáveis** em tema escuro com efeito translúcido:
-  * **Cupom de Natal** (ofertas relâmpago e QR);
-  * **Pix divergente** (conferência de nome e destino);
-  * **Comprovante falso** (vendas e entregas);
-  * **Código por SMS** (alerta de acesso);
-  * **Casa sozinha** (viagem de fim de ano);
-  * **Rolês e eventos** (celular, transporte por app e ponto de encontro).
-* Ao clicar em qualquer cartão, um **painel de detalhes estruturado** é exibido na mesma página com:
-  * **O que costuma acontecer:** descrição do risco comum;
-  * **O que fazer na hora:** orientação prática de prevenção/reação;
-  * **Botão de marcação:** alterna o item como conferido.
+Esta versão corresponde ao primeiro e-mail de submissão, mantendo a aplicação e os materiais de documentação alinhados e com o repositório acessível à organização durante todo o período de avaliação (21 a 25/12/2026, inclusive).
 
-### 2. Progresso e Persistência Local
+## Funcionalidades e resultados
 
-* Barra de progresso em tempo real exibindo quantos cuidados foram conferidos (ex.: `0 / 6` até `6 / 6`).
-* Salvamento automático no navegador via `localStorage` (as marcações permanecem mesmo após atualizar a página).
-* Botão **Resetar** para limpar todas as marcações quando o usuário quiser recomeçar.
+- **Interface moderna e responsiva:** Visual escuro com cartões translúcidos, adaptado para celular e computador, com barra de navegação superior e botão de destaque *Já caí em um golpe / Ajuda*.
+- **Painel "O que você faria?" (6 cenários):** *Cupom de Natal*, *Pix divergente*, *Comprovante falso*, *Código por SMS*, *Casa sozinha* e *Rolês e eventos*. Ao clicar em qualquer cartão, um painel estruturado é exibido na mesma página com duas colunas: **O que costuma acontecer** e **O que fazer na hora**.
+- **Checklist com progresso local (`localStorage`):** Permite marcar cada cuidado como conferido, atualizando a barra de progresso (`0 / 6` até `6 / 6`) diretamente no navegador, sem envio de dados a servidores, além de contar com o botão **Resetar**.
+- **Mini-Quiz educativo ("Golpe ou confiável?"):** 3 cenários fictícios rápidos com feedback explicativo imediato ao selecionar a resposta.
+- **Ajuda e Links Oficiais:** Atalhos diretos para *Celular Seguro (Gov.br)*, *Delegacia Online (RJ)* e orientações do *Banco Central sobre o MED (golpe do Pix)*.
+- **Telefones oficiais de emergência:** Rodapé com atalhos clicáveis no celular para `190` (Polícia Militar), `192` (SAMU), `193` (Bombeiros), `180` (Central da Mulher) e `100` (Direitos Humanos).
 
-### 3. Mini-Quiz Educativo ("Golpe ou confiável?")
+## Tecnologias utilizadas
 
-* 3 cenários **fictícios** de fim de ano (SMS de taxa de entrega, cartão virtual em loja conhecida e falso amigo pedindo Pix).
-* Feedback imediato após a escolha, explicando o porquê de cada resposta.
+- **HTML5** (estrutura semântica da aplicação em página única)
+- **CSS3** (layout responsivo em Grid/Flexbox, tema escuro e efeito translúcido nos cartões)
+- **JavaScript (puro)** (lógica de navegação entre seções, painel dinâmico dos cenários, Mini-Quiz e persistência local via `localStorage`)
 
-### 4. Ajuda, Links Oficiais e Emergência
+## Como executar e testar
 
-* Botão de destaque no topo (**Já caí em um golpe / Ajuda**) que leva diretamente à seção de ação rápida.
-* Cartões com links diretos para canais oficiais:
-  * **Celular Seguro** (Gov.br);
-  * **Delegacia Online (RJ)**;
-  * **Mecanismo Especial de Devolução — MED** (Banco Central).
-* Rodapé com telefones oficiais de emergência clicáveis no celular (`tel:`):
-  * `190` • Polícia Militar
-  * `192` • SAMU
-  * `193` • Bombeiros
-  * `180` • Central de Atendimento à Mulher
-  * `100` • Direitos Humanos
+Não há necessidade de instalar dependências ou configurar servidores.
 
----
-
-## 🔒 Privacidade e Uso de Dados
-
-* Este projeto **não coleta, não solicita e não envia dados pessoais** para servidores.
-* O progresso do checklist é salvo exclusivamente no navegador do próprio usuário (`localStorage`).
-* Todos os exemplos exibidos no Mini-Quiz e nos cartões são **fictícios** e não representam pessoas, empresas ou ocorrências reais.
-* O conteúdo tem caráter exclusivamente **educativo e preventivo**, não substituindo canais oficiais de denúncia ou atendimento de emergência.
-
----
-
-## 🛠️ Tecnologias utilizadas
-
-* **HTML5** (estrutura visual `index.html`)
-* **CSS3** (layout responsivo com Grid/Flexbox, tema escuro e efeito translúcido/`backdrop-filter`)
-* **JavaScript (ES6 puro)** (navegação entre seções, renderização dinâmica dos cartões, mini-quiz e `localStorage`)
-
----
-
-## 📂 Estrutura de Arquivos
-
-```text
-/
-├── index.html   # criação dos elementos visuais HTML
-├──app.js      # construção da interção da pagina estatica
-├──style.css   # estilização da pagina
-└── README.md    # Documentação do projeto
-```
-
----
-
-## ▶️ Como executar e publicar
-
-### Localmente
-
-1. Baixe ou clone este repositório.
-2. Abra o arquivo `index.html` diretamente no navegador (ou utilize a extensão **Live Server** no VS Code).
-
-### Online (HostGator)
-
-* Suba o arquivo `index.html` para a pasta pública (`public_html/` ou uma subpasta como `public_html/natal-seguro/`) no Gerenciador de Arquivos do cPanel da HostGator.
-* **URL publicada:** `[INSIRA AQUI O LINK DO SEU SITE NA HOSTGATOR]`
-
----
-
-## 🚧 Próximos passos (fora desta versão)
-
-* Expandir o banco de cenários fictícios do Mini-Quiz.
-* Adicionar filtro ou busca rápida por palavra-chave nos cenários.
-* Incluir registro de fontes oficiais consultadas e data da última revisão diretamente na interface.
+1. Faça o download ou clone o repositório:
+   ```bash
+   git clone [https://github.com/Guxta-devv/Projeto_Hackathon_de_Natal_2026.git](https://github.com/Guxta-devv/Projeto_Hackathon_de_Natal_2026.git)
