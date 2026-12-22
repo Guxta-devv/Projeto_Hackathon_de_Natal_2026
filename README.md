@@ -16,7 +16,7 @@ A solução entregue é uma aplicação web leve, responsiva e educativa em pág
 
 ## Acesso à entrega
 
-- **Site publicado (HostGator):** [Link da aplicação na HostGator]
+- **Site publicado (Vercel):** [Link da aplicação na Vercel]
 - **Código-fonte:** https://github.com/Guxta-devv/Projeto_Hackathon_de_Natal_2026
 
 ## Versão entregue
