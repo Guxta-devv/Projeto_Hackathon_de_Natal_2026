@@ -21,7 +21,7 @@ A solução entregue é uma aplicação web leve, responsiva e educativa em pág
 
 ## Versão entregue
 
-**Identificação da versão:** [Link do commit no GitHub ou tag da versão, ex.: v1.0.0]
+**Identificação da versão:** [Link do commit no GitHub ou tag da versão, b5a44266a26a00bd588b7fbcfd56e8a1e801670f]
 
 Esta versão corresponde ao primeiro e-mail de submissão, mantendo a aplicação e os materiais de documentação alinhados e com o repositório acessível à organização durante todo o período de avaliação (21 a 25/12/2026, inclusive).
 
