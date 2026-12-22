@@ -4,7 +4,7 @@
 **Tema:** Segurança Pública  
 **Participante:** Luiz Gustavo Figueira Feijó Ganhadeiro  
 **Área de atuação:** Full Stack  
-**Formato da entrega:** Aplicação web (site responsivo em página única)  
+**Formato da entrega:** Aplicação web (site responsivo)  
 **Pitch:** [Vídeo de demonstração (Google Drive)](https://drive.google.com/file/d/1bli70lBTMhV8NC-5tckEpj4Oe4Hi6ycL/view?usp=sharing)  
 **Perfil para divulgação em caso de premiação:** [LinkedIn](https://www.linkedin.com/in/luiz-gustavo-figueira-993404456?utm_source=share_via&utm_content=profile&utm_medium=member_ios) · [Instagram](https://www.instagram.com/guxtazin_021/?hl=pt-br) · [GitHub](https://github.com/Guxta-devv)
 
