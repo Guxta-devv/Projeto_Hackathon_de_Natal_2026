@@ -16,7 +16,7 @@ A solução entregue é uma aplicação web leve, responsiva e educativa em pág
 
 ## Acesso à entrega
 
-- **Site publicado (Vercel):** [Link da aplicação na Vercel]
+- **Site publicado (Vercel):** [Link da aplicação na Vercel: https://projetohackathondenatal2026-fronten.vercel.app/]
 - **Código-fonte:** https://github.com/Guxta-devv/Projeto_Hackathon_de_Natal_2026
 
 ## Versão entregue
